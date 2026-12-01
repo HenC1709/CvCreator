@@ -1,0 +1,46 @@
+.keyword-review label {
+  display: block;
+  margin: 15px 0 6px;
+  font-size: .82rem;
+  font-weight: 560;
+  color: #46434e;
+}
+
+.keyword-review textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 72px;
+  padding: 9px 11px;
+  border: 1px solid #dcdce4;
+  border-radius: 6px;
+  resize: vertical;
+  font: inherit;
+  font-size: .86rem;
+  line-height: 1.45;
+  background: #fdfdfe;
+  color: var(--ink);
+}
+
+.keyword-review textarea:focus { outline: 2px solid #8974b3; outline-offset: 1px; }
+.keyword-review textarea::placeholder { color: #797480; }
+.keyword-review p.keyword-hint { margin: 6px 0 0; font-size: .79rem; }
+.keyword-review .keyword-count {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.keyword-review .keyword-results { display: grid; gap: 14px; padding-top: 14px; margin-top: 14px; border-top: 1px solid var(--edge); }
+.keyword-review .keyword-group h4 { display: flex; align-items: center; gap: 6px; margin: 0 0 7px; font-size: .82rem; font-weight: 600; }
+.keyword-review .keyword-group h4 span { font-weight: 500; color: var(--muted); }
+.keyword-review .keyword-group ul { display: flex; flex-wrap: wrap; gap: 5px; list-style: none; padding: 0; margin: 0; }
+.keyword-review .keyword-group li { padding: 4px 8px; border-radius: 5px; font-size: .8rem; line-height: 1.35; overflow-wrap: anywhere; max-width: 100%; }
+.keyword-review .found h4 svg { color: #477259; }
+.keyword-review .found li { background: #edf5ef; color: #365e48; }
+.keyword-review .missing h4 svg { color: #92723b; }
+.keyword-review .missing li { background: #faf3e7; color: #735423; }
