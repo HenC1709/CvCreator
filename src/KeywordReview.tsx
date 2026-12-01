@@ -1,6 +1,7 @@
 import { useId, useState } from 'react'
 import { CircleCheck, Search, SearchCheck } from 'lucide-react'
 import type { CV } from './model'
+// @ts-expect-error CSS is handled by the app's bundler and has no TypeScript declaration.
 import './keyword-review.css'
 
 const storageKey = 'hoja.cv.vacante.v1'

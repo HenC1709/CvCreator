@@ -59,9 +59,11 @@ function ResumePaper({ cv }: { cv: CV }) {
     { Icon: Globe2, value: personal.website },
   ]
 
+  const hasLetterhead = Boolean(personal.name.trim() || personal.title.trim() || contacts.some(({ value }) => value.trim()))
+
   return (
     <article className={`cvp-paper cvp-paper--${design.template}`} style={{ '--cvp-accent': design.accent } as CSSProperties} aria-label="Currículum">
-      <header className="cvp-letterhead">
+      {hasLetterhead && <header className="cvp-letterhead">
         {personal.name && <h2>{personal.name}</h2>}
         {personal.title && <p className="cvp-profession">{personal.title}</p>}
         <div className="cvp-contacts">
@@ -69,7 +71,7 @@ function ResumePaper({ cv }: { cv: CV }) {
             <span key={index}><Icon size={15} strokeWidth={1.65} aria-hidden="true" />{value}</span>
           ))}
         </div>
-      </header>
+      </header>}
       {summary.trim() && (
         <section className="cvp-section">
           <h3>Perfil profesional</h3>

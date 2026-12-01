@@ -5,6 +5,7 @@ import {
   Plus, Trash2, UserRound, X,
 } from 'lucide-react'
 import type { CV } from './model'
+// @ts-ignore CSS side-effect imports are not declared in this project's TypeScript configuration.
 import './editor.css'
 
 type Section = 'personal' | 'summary' | 'experience' | 'education' | 'skills'

@@ -213,5 +213,7 @@
   }
   .cvp-section h3, .cvp-entry-head, .cvp-organization { break-after: avoid; }
   .cvp-letterhead { break-inside: avoid; }
+  .cvp-entry { break-inside: avoid-page; }
+  .cvp-entry li { break-inside: avoid; }
   .cvp-paper { orphans: 2; widows: 2; }
 }
